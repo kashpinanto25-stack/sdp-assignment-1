@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare Hospital - Caring for Life</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         HEADER & NAVIGATION
+         ============================================ -->
+    <header>
+        <div class="navbar">
+            <!-- Logo Section -->
+            <a href="#home" class="logo">
+                <div class="logo-icon">+</div>
+                <span>Healthcare  Hospital</span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#appointments" class="nav-link">Appointments</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION / BANNER
+         ============================================ -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-text">HealthCare Hospital</h1>
+            <p class="fade-in-text">Caring for Life</p>
+            <p class="hero-subtitle fade-in-text">Excellence in Healthcare, Compassion in Every Care</p>
+            <button class="cta-button" id="appointmentBtn">Book Appointment</button>
+        </div>
+    </section>
+
+    <!-- ============================================
+         STATISTICS SECTION
+         ============================================ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="5000">0</h3>
+                    <p>Happy Patients</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="150">0</h3>
+                    <p>Expert Doctors</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p>Medical Services</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fade-up">
+                    <h2>About HealthCare Hospital</h2>
+                    <p>Since 1999, HealthCare Hospital has been a beacon of hope in healthcare excellence. We are committed to providing world-class medical services with compassion and professionalism.</p>
+                    <p>Our state-of-the-art facilities and highly qualified medical professionals ensure that every patient receives the best possible care tailored to their individual needs.</p>
+                    <ul class="about-features">
+                        <li>✓ Advanced Medical Technology</li>
+                        <li>✓ 24/7 Emergency Services</li>
+                        <li>✓ Experienced Medical Staff</li>
+                        <li>✓ Patient-Centric Approach</li>
+                    </ul>
+                </div>
+                <div class="about-image fade-up">
+                    <div class="placeholder-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#e8f4f8"/>
+                            <circle cx="200" cy="150" r="80" fill="#0066cc" opacity="0.2"/>
+                            <circle cx="150" cy="100" r="30" fill="#00b050" opacity="0.3"/>
+                            <circle cx="250" cy="200" r="40" fill="#1e90ff" opacity="0.2"/>
+                            <text x="200" y="160" font-size="20" fill="#0066cc" text-anchor="middle">Healthcare Excellence</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SERVICES SECTION
+         ============================================ -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title fade-up">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card fade-up" data-service="general">
+                    <div class="service-icon">🏥</div>
+                    <h3>General Treatment</h3>
+                    <p>Comprehensive medical care for general health conditions with experienced healthcare professionals.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+                <div class="service-card fade-up" data-service="cardiology">
+                    <div class="service-icon">❤️</div>
+                    <h3>Cardiology</h3>
+                    <p>Specialized cardiac care and treatment for heart-related conditions with state-of-the-art equipment.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+                <div class="service-card fade-up" data-service="neurology">
+                    <div class="service-icon">🧠</div>
+                    <h3>Neurology</h3>
+                    <p>Expert neurological services for brain and nervous system disorders with modern diagnostic tools.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+                <div class="service-card fade-up" data-service="dental">
+                    <div class="service-icon">🦷</div>
+                    <h3>Dental Care</h3>
+                    <p>Complete dental services from routine checkups to advanced cosmetic and restorative procedures.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+                <div class="service-card fade-up" data-service="pediatrics">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized care for children and infants with compassionate and skilled pediatric specialists.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+                <div class="service-card fade-up" data-service="emergency">
+                    <div class="service-icon">🩺</div>
+                    <h3>Emergency</h3>
+                    <p>24/7 emergency services with rapid response and critical care for urgent medical situations.</p>
+                    <a href="javascript:void(0)" class="learn-more">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DOCTORS SECTION
+         ============================================ -->
+    <section id="doctors" class="doctors-section">
+        <div class="container">
+            <h2 class="section-title fade-up">Our Expert Doctors</h2>
+            <div class="doctors-grid">
+                <div class="doctor-card fade-up">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. James Smith</h3>
+                    <p class="specialization">Cardiology Specialist</p>
+                    <p class="bio">20+ years of experience in cardiac surgery and treatment. Board certified with international recognition.</p>
+                    <div class="doctor-contact">
+                        <span>📧 j.smith@hospital.com</span>
+                    </div>
+                </div>
+                <div class="doctor-card fade-up">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Sarah Johnson</h3>
+                    <p class="specialization">Neurology Expert</p>
+                    <p class="bio">Specialized in neurological disorders and brain surgery with research publications in leading journals.</p>
+                    <div class="doctor-contact">
+                        <span>📧 s.johnson@hospital.com</span>
+                    </div>
+                </div>
+                <div class="doctor-card fade-up">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Michael Chen</h3>
+                    <p class="specialization">Chief Physician</p>
+                    <p class="bio">Dedicated primary care physician with comprehensive medical knowledge and holistic approach to patient care.</p>
+                    <div class="doctor-contact">
+                        <span>📧 m.chen@hospital.com</span>
+                    </div>
+                </div>
+                <div class="doctor-card fade-up">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Emma Wilson</h3>
+                    <p class="specialization">Pediatrics Head</p>
+                    <p class="bio">Compassionate specialist in children's healthcare with 15+ years of experience in pediatric medicine.</p>
+                    <div class="doctor-contact">
+                        <span>📧 e.wilson@hospital.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS SECTION
+         ============================================ -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title fade-up">Patient Testimonials</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card fade-up">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The care I received at HealthCare Hospital was exceptional. The doctors were professional and the staff was incredibly supportive throughout my treatment."</p>
+                    <p class="testimonial-author">- John Michael</p>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best medical facility I've ever experienced. Modern equipment, highly skilled doctors, and a caring team that treats patients like family."</p>
+                    <p class="testimonial-author">- Sarah Elizabeth</p>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"My family and I have been patients here for years. Consistent excellence in healthcare and genuine care for patient well-being is what sets them apart."</p>
+                    <p class="testimonial-author">- Robert Johnson</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         APPOINTMENTS BOOKING SECTION
+         ============================================ -->
+    <section id="appointments" class="appointments-section">
+        <div class="container">
+            <h2 class="section-title fade-up">Book an Appointment</h2>
+            <div class="form-container fade-up">
+                <div class="form-header">
+                    <h3>Schedule Your Visit</h3>
+                    <p>Fill out the form below and our team will confirm your appointment within 24 hours</p>
+                </div>
+
+                <div class="success-message" id="successMessage">
+                    <span class="success-icon">✓</span>
+                    <div>
+                        <strong>Success!</strong>
+                        <p>Your appointment request has been submitted successfully! We'll contact you soon to confirm.</p>
+                    </div>
+                </div>
+
+                <div class="error-message" id="errorMessage">
+                    <span class="error-icon">✕</span>
+                    <p id="errorText"></p>
+                </div>
+
+                <form id="appointmentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <span class="error-text" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <span class="error-text" id="emailError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                            <span class="error-text" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" placeholder="25" min="1" max="120">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="department">Department *</label>
+                            <select id="department" name="department" required>
+                                <option value="">Select a Department</option>
+                                <option value="general">General Treatment</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="dental">Dental Care</option>
+                                <option value="pediatrics">Pediatrics</option>
+                                <option value="emergency">Emergency</option>
+                            </select>
+                            <span class="error-text" id="departmentError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" name="date" required>
+                            <span class="error-text" id="dateError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" name="message" placeholder="Tell us more about your condition or medical history..."></textarea>
+                    </div>
+
+                    <div class="form-footer">
+                        <p class="disclaimer">* Required fields. We respect your privacy and will not share your information.</p>
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span>Submit Appointment Request</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SERVICE MODAL
+         ============================================ -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-icon" id="modalIcon"></div>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-details">
+                    <h4>What to Expect:</h4>
+                    <ul id="modalDetails"></ul>
+                </div>
+                <button class="modal-cta" id="modalCTA">Book Appointment</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HealthCare Hospital</h3>
+                <p>Excellence in Healthcare, Compassion in Every Care</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📍 123 Medical Street, Health City, HC 12345</p>
+                <p>📞 +1 (555) 123-4567</p>
+                <p>📧 info@healthcarehospital.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#doctors">Doctors</a>
+                    <a href="#appointments">Appointments</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                <p>Saturday: 8:00 AM - 2:00 PM</p>
+                <p>Sunday & Holidays: 24/7 Emergency</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 HealthCare Hospital. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
